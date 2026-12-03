@@ -1,9 +1,9 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-narrow.svg">
-  <img src="assets/header.svg" width="100%" alt="Fardin Abdullah. Computer science and engineering, with astronomy and astrophysics. Understand the fundamentals. Build the systems. Advance the science. Engineer the future. Beside the text, the measured spectrum of the star 18 Scorpii is wrapped into a ring around a glowing star, with the hydrogen beta line marked.">
+  <img src="assets/header.svg" width="100%" alt="Fardin Abdullah. Computer science and engineering, with astronomy and astrophysics. Understand the fundamentals. Build the systems. Advance the science. Engineer the future. Beside the text, the view flies through the night sky into the star 18 Scorpii, and its measured spectrum unrolls into a ring around it.">
 </picture>
 
-<sub>The ring is real data: light from 18 Scorpii, a near-twin of the Sun, between 4800 and 4900 Å. Each dark line is a wavelength absorbed in the star's atmosphere. The look borrows from JARVIS. The numbers come from a telescope, and [this script](assets/build_art.py) draws them.</sub>
+<sub>This is real data. The sky is a star catalogue, and the ring is light from 18 Scorpii, a near-twin of the Sun. Each dark line is a wavelength absorbed in the star's atmosphere. The look borrows from JARVIS, and [this script](assets/build_art.py) draws it.</sub>
 
 I'm a Computer Science and Engineering undergraduate at Independent University, Bangladesh, with a minor in Astronomy and Astrophysics. I work on scientific computing, machine learning for images, and full-stack software. I like knowing how a thing works underneath before I build on top of it.
 
@@ -31,15 +31,24 @@ A team entry for Aethermind 2026, a national innovation challenge at BRAC Univer
 
 ### [Galaxy classifier](https://github.com/fardinabdullah/galaxy-classifier) (early stage)
 
-Sorting galaxies by shape, using the 17,736 images in Galaxy10 DECaLS. The scripts that download, check and split the data are written, along with three contrast filters. Feature extraction comes next, then training. There are no model results yet.
+<img src="assets/galaxy.svg" width="100%" alt="Animation of a simulated spiral galaxy. Face-on, its arms are in plain view. As it tilts edge-on the arms disappear, leaving a thin disc with a central bulge.">
+
+Sorting galaxies by shape, using the 17,736 images in Galaxy10 DECaLS. Part of the difficulty is the viewing angle: one galaxy can belong to different classes depending on how it is tilted towards us. The scripts that download, check and split the data are written, along with three contrast filters. Feature extraction comes next, then training. There are no model results yet.
 
 `Python` `OpenCV` `NumPy`
 
 ## Research in progress
 
-The code for these is not public yet.
+### Cosmological data analysis
 
-- **Cosmological data analysis.** A pipeline for Type Ia supernova data such as Union3: distance moduli, covariance matrices and parameter estimation. The goal is reusable software that can take other probes and models.
+<img src="assets/supernovae.svg" width="100%" alt="Animated plot of 22 binned supernova distances from Union3 against redshift. The points rise above the flat line for a matter-only universe and follow the curve for a universe with dark energy.">
+
+A pipeline for Type Ia supernova data: distance moduli, covariance matrices and parameter estimation. The goal is reusable software that can take other probes and models. The pipeline is not public yet.
+
+The figure uses the public [Union3](https://github.com/rubind/union3_release) distances. [A short script](assets/prepare_data.py) fits a flat universe to them with the full covariance matrix and gets a matter density of 0.356, the same as the [published value](https://arxiv.org/abs/2311.12098). The points' errors are linked, so neighbouring points can sit on the same side of the curve.
+
+### Also under way, not public yet
+
 - **Brain MRI classification.** Experiments with ResNet-50 and DenseNet-121 on glioma, meningioma, pituitary and no-tumour scans, using Grad-CAM to see what the networks look at.
 - **AirSense.** Analysis and visualisation of PM2.5 air quality in Dhaka.
 
